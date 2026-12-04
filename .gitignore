@@ -1,0 +1,20 @@
+# Local data and production configuration are never source files.
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+settings.local.json
+设置.json
+/data/
+/输出/
+/outputs/
+*.sqlite
+*.sqlite-*
+*.csv
+*.xlsx
+*.xls
+*.zip
+!examples/demo_monthly.xlsx
