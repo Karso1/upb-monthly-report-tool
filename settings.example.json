@@ -1,0 +1,15 @@
+{
+  "source": "examples/demo_monthly.xlsx",
+  "root": "data/UPB",
+  "annual_active": {},
+  "rules": {
+    "hkd_usd": 0.1282,
+    "physical_cost": 35.0,
+    "virtual_cost": 1.5,
+    "recharge_rate": 0.003,
+    "shared_rate": 0.003,
+    "fx_rate": 0.01,
+    "fx_bases": {"Passto":"HKD","Reap":"USD","StraitsX":"SGD","光子易":null},
+    "shared": ["Demo Shared Merchant"]
+  }
+}
